@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anime Memory Game Soft</title>
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="javascript/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Anime Memory Game Soft</h1>
+        <p>Encontre os pares e complete o desafio, este jogo de memoria possui tempo limite de 5 minutos para conclusão. Boa Sorte!</p>
+    </header>
+
+    <main>
+        <div class="page-layout">
+            <div class="side-left">
+                <img src="imagens-do-site/Externos-Site/anime-decoração1.jpg"
+                     alt="Ilustração decorativa de anime">
+            </div>
+            <div class="game-area">
+
+                <section class="game-info">
+                    <h2>Tempo de jogo</h2>
+                    <p id="timer">00:00</p>
+                </section>
+
+                <section class="game-container">
+                    <div id="game-board" class="game-board">
+                    </div>
+                </section>
+
+            </div>
+
+
+            <div class="side-right">
+                <img src="imagens-do-site/Externos-Site/anime-decoração2.jpg"
+                     alt="Ilustração decorativa de jogos">
+            </div>
+
+        </div>
+
+
+        <section id="victory-screen" class="victory-screen">
+
+            <h2>Jogo Finalizado com sucesso. Você venceu!</h2>
+
+            <p>Você encontrou todos as imagens pares do jogo, se quiser jogar novamente, clique no botão mais abaixo.</p>
+            <p>
+                Seu tempo:
+                <span id="final-time">00:00</span>
+            </p>
+
+            <button id="play-again">
+                Jogar novamente
+            </button>
+
+        </section>
+    </main>
+    <footer class="site-footer">
+
+        <p>
+            Este projeto possui finalidade exclusivamente educacional
+            e acadêmica, sem fins lucrativos.
+        </p>
+
+        <p>
+            Personagens, imagens e marcas utilizados pertencem
+            aos seus respectivos criadores e detentores de direitos autorais.
+        </p>
+
+        <p class="copyright">
+            Anime Memory Game Soft © 2026
+        </p>
+
+    </footer>
+</body>
+</html>
